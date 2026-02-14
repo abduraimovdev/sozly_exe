@@ -1,0 +1,1 @@
+# sozly_exe
